@@ -33,7 +33,7 @@ const Footer = () => {
           </a>
 
           <a
-            href="https://www.linkedin.com/in/hosnaqasmei/"
+            href="linkedin.com/in/jashanpreet-singh-4015603ab"
             rel="noreferrer"
             target="_blank"
           >
